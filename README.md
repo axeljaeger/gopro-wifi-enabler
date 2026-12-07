@@ -1,6 +1,6 @@
 # GoPro WiFI Enabler
-*Enabler to work with the GoPro API*
 
+_Enabler to work with the GoPro API_
 
 [![Static Badge](https://img.shields.io/badge/Go%20to%20app-black?logo=github)](https://axeljaeger.github.io/gopro-wifi-enabler/)
 [![Chromatic](https://github.com/axeljaeger/gopro-wifi-enabler/actions/workflows/chromatic.yaml/badge.svg)](https://github.com/axeljaeger/gopro-wifi-enabler/actions/workflows/chromatic.yaml)
@@ -8,7 +8,8 @@
 
 In order to start developing applications against the [GoPro HTTP API](https://gopro.github.io/OpenGoPro/http) over WIFI, you need to enable the WIFI interface using Bluetooth. This application gives you a fast and easy way to do this, so you can start working with the HTTP API. The technical foundation is the [WebBluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API).
 
-## Plattform Support ##
+## Plattform Support
+
 This application was successfully tested on Mac using Chrome. It will not work in Safari or Firefox due to the missing WebBluetooth API. Chrome on Windows was so far not successfull.
 
 ## Bluetooth troubleshooting

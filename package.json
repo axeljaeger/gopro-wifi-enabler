@@ -11,8 +11,8 @@
     "@mui/icons-material": "^9.5.0",
     "@mui/material": "^9.1.2",
     "@types/web-bluetooth": "^0.0.21",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-qr-code": "^2.2.0",
     "typescript": "^7.0.2",
     "web-vitals": "^6.2.3"
@@ -41,13 +41,13 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
+    "@biomejs/biome": "^2.6.10",
     "@chromatic-com/storybook": "^5.3.1",
     "@storybook/addon-docs": "^10.6.1",
     "@storybook/addon-links": "^10.6.1",
     "@storybook/react-vite": "^10.6.1",
     "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.0.3",
     "babel-plugin-named-exports-order": "^0.0.2",
