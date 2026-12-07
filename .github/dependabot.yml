@@ -14,21 +14,21 @@ updates:
     groups:
       storybook:
         patterns:
-            - "storybook"
-            - "@storybook/*"
-            - "chromatic"
+          - "storybook"
+          - "@storybook/*"
+          - "chromatic"
       mui:
         patterns:
-            - "@mui/*"
+          - "@mui/*"
       testing-library:
         patterns:
-            - "@testing-library/*"
+          - "@testing-library/*"
       react:
         patterns:
-            - "react"
-            - "react-dom"
-            - "@types/react"
-            - "@types/react-dom"
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
