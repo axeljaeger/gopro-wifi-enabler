@@ -2,7 +2,6 @@
 
 _Enabler to work with the GoPro API_
 
-
 [![Static Badge](https://img.shields.io/badge/Go%20to%20app-black?logo=github)](https://axeljaeger.github.io/gopro-wifi-enabler/)
 [![Chromatic](https://github.com/axeljaeger/gopro-wifi-enabler/actions/workflows/chromatic.yaml/badge.svg)](https://github.com/axeljaeger/gopro-wifi-enabler/actions/workflows/chromatic.yaml)
 [![Storybook](https://img.shields.io/badge/storybook-26077C?logo=storybook&logoColor=%23ffffff&labelColor=%23E06A8C)](https://main--64f774d623d944150305ccd4.chromatic.com/)
