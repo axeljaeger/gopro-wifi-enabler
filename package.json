@@ -10,7 +10,7 @@
     "@icons-pack/react-simple-icons": "^13.15.1",
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.1.2",
-    "@types/web-bluetooth": "^0.0.21",
+    "@types/web-bluetooth": "^0.0.22",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-qr-code": "^2.2.0",
